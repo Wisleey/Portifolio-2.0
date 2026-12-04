@@ -99,14 +99,17 @@ export function Hero() {
               data-hero-photo
               className="absolute inset-0 overflow-hidden bg-surface"
             >
-              <Image
-                src={site.portrait}
-                alt={site.portraitAlt}
-                fill
-                priority
-                sizes="(min-width: 1024px) 480px, 90vw"
-                className="hero-photo object-cover object-top"
-              />
+              {/* o GSAP anima este invólucro; a imagem fica livre para o zoom do hover em CSS */}
+              <div data-hero-zoom className="absolute inset-0">
+                <Image
+                  src={site.portrait}
+                  alt={site.portraitAlt}
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 480px, 90vw"
+                  className="hero-photo object-cover object-top"
+                />
+              </div>
               <div
                 aria-hidden
                 className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-background/90 to-transparent"

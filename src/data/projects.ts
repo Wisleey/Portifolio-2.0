@@ -2,6 +2,54 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    slug: "mais-facil",
+    title: "Loja +Fácil",
+    role: "Full stack · Java",
+    problem:
+      "Vender online para todo o Brasil com frete real e pagamento seguro, sem exigir cadastro.",
+    context: "Loja virtual de móveis e eletrônicos, do catálogo ao painel do lojista.",
+    solution:
+      "API em Java 21 e Spring Boot com estoque, pedidos e relatórios, Pix e cartão pelo Asaas com webhooks e frete pelo Melhor Envio.",
+    stack: ["Java 21", "Spring Boot", "Next.js", "PostgreSQL"],
+    live: "https://loja-mais-facil-front.vercel.app/",
+    image: "/projects/mais-facil.png",
+    imageAlt: "Página inicial da loja virtual +Fácil, com smartphone, relógio e fones.",
+    status: "live",
+    highlight: true,
+  },
+  {
+    slug: "fazpramim",
+    title: "FazPraMim",
+    role: "Full stack · SaaS",
+    problem:
+      "Encontrar um profissional de confiança na região e comparar preços antes de contratar.",
+    context: "SaaS próprio que conecta clientes a prestadores de serviço.",
+    solution:
+      "Pedidos, propostas, contratos, chat e avaliações em Java 21 e Spring Boot, com busca por região em PostGIS e assinaturas via Stripe.",
+    stack: ["Java 21", "Spring Boot", "Stripe", "Next.js", "PostGIS"],
+    live: "https://faz-pra-min-front.vercel.app/",
+    image: "/projects/fazpramim.png",
+    imageAlt: "Página inicial do FazPraMim com a busca de serviços por região.",
+    status: "live",
+    highlight: true,
+  },
+  {
+    slug: "minhas-comissoes",
+    title: "Minhas Comissões",
+    role: "Full stack",
+    problem:
+      "Quem vive de comissão perde parcelas de vista em planilhas soltas.",
+    context: "Aplicação web de controle de comissões, entregue como freelancer.",
+    solution:
+      "Vendas à vista ou parceladas distribuídas mês a mês, com totais do período, marcação de recebimento e exportação em CSV.",
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle ORM"],
+    live: "https://planilia-mu.vercel.app/",
+    image: "/projects/minhas-comissoes.png",
+    imageAlt: "Página inicial do Minhas Comissões com o painel de valores a receber.",
+    status: "live",
+    highlight: true,
+  },
+  {
     slug: "imobia",
     title: "ImobIA Zap",
     role: "Full stack · IA",

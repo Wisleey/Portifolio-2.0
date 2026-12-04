@@ -8,7 +8,7 @@ export const stackGroups: StackGroup[] = [
   },
   {
     label: "Back-end",
-    items: ["Node.js", "Java", "Spring Boot"],
+    items: ["Java 21", "Spring Boot", "Node.js"],
   },
   {
     label: "Dados",
@@ -16,7 +16,7 @@ export const stackGroups: StackGroup[] = [
   },
   {
     label: "Integrações",
-    items: ["Pagar.me", "Stripe", "Clicksign"],
+    items: ["Asaas", "Stripe", "Pagar.me"],
   },
   {
     label: "Entrega",

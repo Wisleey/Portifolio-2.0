@@ -25,10 +25,12 @@ function WorkCard({ project, index }: { project: Project; index: number }) {
         className="object-cover object-top"
       />
       <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent" />
+      {/* escurece o topo para o rótulo ficar legível em capturas claras */}
+      <div aria-hidden className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-background via-background/80 to-transparent" />
       <div aria-hidden className="work-card__shape absolute bottom-0 right-0 h-2/5 w-2/5 bg-accent/90" />
 
       <div className="absolute inset-0 flex flex-col justify-between p-5 md:p-6">
-        <p className="eyebrow flex items-center justify-between text-muted">
+        <p className="eyebrow flex items-center justify-between text-foreground/80">
           <span className="text-accent">{String(index + 1).padStart(2, "0")}</span>
           <span>{project.role}</span>
         </p>

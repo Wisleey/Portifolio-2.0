@@ -44,6 +44,10 @@ export function IntroLoader() {
       return;
     }
 
+    // O JS assumiu: desliga a rede de segurança do CSS, senão ela esconde a
+    // intro antes do fim quando a aba fica em segundo plano ou trava.
+    el.style.animation = "none";
+
     const html = document.documentElement;
     html.style.overflow = "hidden";
 
@@ -151,7 +155,15 @@ export function IntroLoader() {
     };
     window.addEventListener("keydown", skip);
 
+    // Em aparelho lento o GSAP estica a intro; passado o limite, ela termina
+    // de uma vez e libera o hero.
+    const limit = window.setTimeout(() => {
+      signal();
+      setDone(true);
+    }, 8000);
+
     return () => {
+      window.clearTimeout(limit);
       window.removeEventListener("keydown", skip);
       html.style.overflow = "";
       ctx.revert();

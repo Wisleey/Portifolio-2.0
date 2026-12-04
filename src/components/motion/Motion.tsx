@@ -35,8 +35,8 @@ export function Motion() {
         .from("[data-hero-disc]", { scale: 0, rotate: -90, duration: 1.5, ease: "expo.inOut" }, 0)
         .from("[data-hero-ring]", { scale: 0.4, autoAlpha: 0, duration: 1.8 }, 0.3)
         .from("[data-hero-photo]", { clipPath: "inset(100% 0% 0% 0%)", duration: 1.4, ease: "expo.inOut" }, 0.15)
-        .from("[data-hero-photo] img", { scale: 1.35, duration: 2 }, 0.15)
-        .from("[data-hero-line] > span", { yPercent: 115, duration: 1.2, stagger: 0.1 }, 0.25)
+        .from("[data-hero-zoom]", { scale: 1.35, duration: 2 }, 0.15)
+        .from("[data-hero-line] > span", { yPercent: 135, duration: 1.2, stagger: 0.1 }, 0.25)
         .from("[data-hero-fade]", { y: 28, autoAlpha: 0, duration: 1, stagger: 0.08 }, 0.7)
         .add(() => {
           document.querySelectorAll<HTMLElement>("[data-hero-count]").forEach((el) => {
@@ -54,7 +54,7 @@ export function Motion() {
       // ---------- Rolagem ----------
       gsap.utils.toArray<HTMLElement>("[data-lines]").forEach((block) => {
         gsap.from(block.querySelectorAll(".line-mask > span"), {
-          yPercent: 115,
+          yPercent: 135,
           duration: 1.15,
           ease: "expo.out",
           stagger: 0.09,
